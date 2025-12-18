@@ -1,0 +1,395 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 14",
+    "category": "Electronics",
+    "rating": 4.7,
+    "image": "https://m.media-amazon.com/images/I/61bK6PMOC3L.AC_UF1000,1000_QL80.jpg",
+    "featured": true,
+    "specifications": {
+      "Display": "6.1-inch OLED, 1170 x 2532 pixels",
+      "Processor": "A15 Bionic chip",
+      "Camera": "Dual 12MP system (Wide + Ultra Wide)",
+      "Battery": "17 hours of video playback",
+      "Storage": "128GB, 256GB, 512GB",
+      "OS": "iOS 16",
+      "Weight": "174 grams",
+      "Water Resistance": "IP68"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-04-01",
+        "price": 69999,
+        "discount": 10,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-05-01",
+        "price": 70999,
+        "discount": 8,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sony WH-1000XM5",
+    "category": "Electronics",
+    "rating": 4.5,
+    "image": "https://th.bing.com/th/id/OIP.6mxvtD4DVM3J2cxc-ypAgAHaHa?w=180&h=180&c=7&r=0&o=5&dpr=1.1&pid=1.7",
+    "featured": false,
+    "specifications": {
+      "Noise Cancellation": "Industry-leading",
+      "Battery Life": "Up to 30 hours",
+      "Bluetooth": "Bluetooth 5.2",
+      "Weight": "254 grams",
+      "Driver Type": "30mm dynamic drivers",
+      "Color": "Black, Silver",
+      "Charging Port": "USB-C"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-03-15",
+        "price": 29999,
+        "discount": 12,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-04-10",
+        "price": 30999,
+        "discount": 10,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S23",
+    "category": "Electronics",
+    "rating": 4.8,
+    "image": "https://m.media-amazon.com/images/I/61RZDb2mQxL.AC_UF1000,1000_QL80.jpg",
+    "featured": true,
+    "specifications": {
+      "Display": "6.1-inch Dynamic AMOLED 2X, 120Hz, HDR10+, 1200 nits (HBM), 1750 nits (peak)",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Camera": "Triple 50MP (wide), 10MP (telephoto), 12MP (ultrawide)",
+      "Battery": "3900mAh with fast charging",
+      "Storage": "128GB, 256GB, 512GB",
+      "OS": "Android 13, One UI 5.1",
+      "Weight": "168 grams",
+      "Water Resistance": "IP68"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-03-10",
+        "price": 84999,
+        "discount": 15,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-04-05",
+        "price": 86999,
+        "discount": 13,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Apple MacBook Air M2",
+    "category": "Electronics",
+    "rating": 4.9,
+    "image": "https://m.media-amazon.com/images/I/71f5Eu5lJSL.AC_UF1000,1000_QL80.jpg",
+    "featured": true,
+    "specifications": {
+      "Display": "13.6-inch Retina display",
+      "Processor": "Apple M2 Chip",
+      "Memory": "8GB (configurable to 16GB)",
+      "Storage": "256GB SSD (configurable to 512GB/1TB)",
+      "Battery": "Up to 18 hours of video playback",
+      "Operating System": "macOS Ventura",
+      "Weight": "1.24 kg"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-03-05",
+        "price": 124999,
+        "discount": 8,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-04-15",
+        "price": 126999,
+        "discount": 7,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Bose QuietComfort 45",
+    "category": "Electronics",
+    "rating": 4.6,
+    "image": "https://th.bing.com/th/id/OIP.o5xAuI-iPJRhhHM81uj8vAHaGD?w=199&h=180&c=7&r=0&o=5&dpr=1.1&pid=1.7",
+    "featured": false,
+    "specifications": {
+      "Noise Cancellation": "Adaptive Noise Cancelling",
+      "Battery Life": "24 hours",
+      "Bluetooth": "Bluetooth 5.1",
+      "Weight": "240 grams",
+      "Driver Type": "40mm dynamic drivers",
+      "Color": "Black, White"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-02-10",
+        "price": 32999,
+        "discount": 10,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-03-01",
+        "price": 33999,
+        "discount": 9,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Nike Air Max 270",
+    "category": "Fashion",
+    "rating": 4.5,
+    "image": "https://th.bing.com/th/id/OIP.0_x1xzuvmk-c13I4Tcda8gHaFN?w=257&h=181&c=7&r=0&o=5&dpr=1.1&pid=1.7",
+    "featured": false,
+    "specifications": {
+      "Material": "Mesh upper with synthetic overlays",
+      "Sole": "Air Max 270 unit",
+      "Heel Height": "32mm",
+      "Closure": "Lace-up",
+      "Weight": "340 grams",
+      "Color": "White/Black",
+      "Size Range": "6 to 14 US"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-02-12",
+        "price": 9999,
+        "discount": 15,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-03-01",
+        "price": 10499,
+        "discount": 12,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Levi's Slim Fit Jeans",
+    "category": "Fashion",
+    "rating": 4.3,
+    "image": "https://th.bing.com/th/id/OIP.VxzA5K7cYit7fZknC6Xt5AHaHa?w=197&h=197&c=7&r=0&o=5&dpr=1.1&pid=1.7",
+    "featured": false,
+    "specifications": {
+      "Material": "98% cotton, 2% elastane",
+      "Fit": "Slim fit",
+      "Waistband": "Stretchable",
+      "Color": "Indigo, Black",
+      "Size Range": "28 to 38 inches"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-01-20",
+        "price": 2499,
+        "discount": 20,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/dp/B08G9K1V6L"
+      },
+      {
+        "timestamp": "2025-02-15",
+        "price": 2599,
+        "discount": 18,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/apple-iphone-14"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Samsung Galaxy Tab S9",
+    "category": "Electronics",
+    "rating": 4.6,
+    "image": "https://m.media-amazon.com/images/I/618Acjb5AhL.AC_UY327_FMwebp_QL65.jpg",
+    "featured": true,
+    "specifications": {
+      "Display": "11-inch Dynamic AMOLED 2X, 120Hz",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Battery": "8400mAh",
+      "Storage": "128GB, 256GB (expandable)",
+      "RAM": "8GB",
+      "OS": "Android 13",
+      "Weight": "498 grams"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-04-01",
+        "price": 74999,
+        "discount": 10,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/Samsung-Galaxy-Dynamic-Display-Expandable/dp/B0CCRTZSFJ/ref=sr_1_1?dib=eyJ2IjoiMSJ9.yGjFng6v8mtma6lwYFKmiP5K4RXy6VSIHfixcGdxQRtrjCrWhLDVZHCB9dacvd5th9LVEGjppfi5lMWNRWX1JKMIc_syZezIvfeSN49msLe5zrtPSw9r9bgWy7eue0mgGmnjvh5eAYJ_AfrLB4eQve0cGHeufwEZfSVPH488gXlBZZ4B25J9OD104JIEjgnmtHctOUnk-CE7u4B1QE33fI6MBTMtTi32KY2YYgR8d_g.YtQtLd-ZrVUwsw8etlCCkkvFrdgktLw4NVV6ILxztjU&dib_tag=se&keywords=Samsung%2BGalaxy%2BTab%2BS9&nsdOptOutParam=true&qid=1747488474&sr=8-1&th=1"
+      },
+      {
+        "timestamp": "2025-05-01",
+        "price": 76499,
+        "discount": 8,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/samsung-galaxy-tab-s9-8-gb-ram-128-rom-11-0-inch-wi-fi-only-tablet-beige/p/itm418e937067867?pid=TABGRT4MPMFKKFVJ&lid=LSTTABGRT4MPMFKKFVJFOHJVL&marketplace=FLIPKART&q=Samsung+Galaxy+Tab+S9&store=tyy%2Fhry&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=17eeab90-6f62-418e-a7ff-1a76503905a1.TABGRT4MPMFKKFVJ.SEARCH&ppt=hp&ppn=homepage&ssid=jqjfef6h400000001747488584257&qH=f24b0a82d75c1252"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Asus ROG Strix G16",
+    "category": "Electronics",
+    "rating": 4.7,
+    "image": "https://m.media-amazon.com/images/I/71qRWDn7yoL.AC_UY327_FMwebp_QL65.jpg",
+    "featured": false,
+    "specifications": {
+      "Display": "16-inch FHD+ 165Hz",
+      "Processor": "Intel i7-13650HX",
+      "Graphics": "NVIDIA RTX 4060",
+      "RAM": "16GB DDR5",
+      "Storage": "1TB SSD",
+      "Weight": "2.5 kg",
+      "OS": "Windows 11"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-03-20",
+        "price": 139999,
+        "discount": 12,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/ASUS-40-64cm-i7-13650HX-GeForce-G614JI-BG711WS/dp/B0D25VFLCN/ref=sr_1_2?crid=34A43PZKEZBLU&dib=eyJ2IjoiMSJ9.u_gfDxcKwQZhgQKpuO8fRA09O-_cgwzGzdTq2GieaZiftX61Oyzs_ldLFWZAL5Tt_LbFZxmJHogL6AzpYwRItV1KBIJIdjXkFTn0gS70snaYlWEubswo0FzSQgNVS8vTAt5y_Rj6jPtuPdrofRMbkRWT8tcgefRwb7QQJKDh-oZSDXbLtWgxh9FFXYhoOhPjqLpXsae-q5KpBM9DqI1d5YQwbJOoy19QDXXy2YjFclE.J09hwajQ91trk1wT-Y7QIYo59L-3usDPIkOdKLhcR5A&dib_tag=se&keywords=Asus+ROG+Strix+G16&nsdOptOutParam=true&qid=1747488660&sprefix=asus+rog+strix+g16%2Caps%2C1020&sr=8-2"
+      },
+      {
+        "timestamp": "2025-04-25",
+        "price": 142999,
+        "discount": 10,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/asus-vivobook-s-15-oled-powered-copilot-ai-pc-snapdragon-x-elite-16-gb-1-tb-ssd-windows-11-home-s5507qad-ma751ws-thin-light-laptop/p/itm64aa566d270be?pid=COMHFCBZWQSYPBH7&lid=LSTCOMHFCBZWQSYPBH70HEF0E&marketplace=FLIPKART&q=Asus+ROG+Strix+G16&store=6bo%2Fb5g&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=en_FwpmBP7JNgQGYjF42JsIVByqVIiLXG2Y3PMQV5iGbX7drHdKtU79MRHyurt4EHOGB2aXJ7mwfkVuydf5JhIG2fUFjCTyOHoHZs-Z5_PS_w0%3D&ppt=sp&ppn=sp&ssid=13pi3ziwnk0000001747488648158&qH=2c3a6fee4958ab31"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "JBL Flip 6",
+    "category": "Electronics",
+    "rating": 4.4,
+    "image": "https://m.media-amazon.com/images/I/61HpQ8FOCNL.AC_UY327_FMwebp_QL65.jpg",
+    "featured": false,
+    "specifications": {
+      "Battery Life": "12 hours",
+      "Connectivity": "Bluetooth 5.1",
+      "Waterproof": "IP67 rated",
+      "Output Power": "30W",
+      "Weight": "550 grams",
+      "Color": "Blue, Black, Red"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-03-01",
+        "price": 8999,
+        "discount": 20,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/JBL-Bluetooth-Dustproof-PartyBoost-Personalization/dp/B09NCDDM7T/ref=sr_1_5?crid=2BKESCTAW3A4J&dib=eyJ2IjoiMSJ9.BDiBxzqDfJBKd2m2sjpGhUdh67ZAvs9u2WFoJUHxy_tPpKdIegMw6r1C3WrG_Wk_Tg2WetZzWsidQSSxoM6eSOD-1rdeD3sxmX37rBePirLseFfCkXLrjSNobFRCSHQU9mh2x6WtQbM9QHYmSBF2RY7wytfhLX2zudDWjzK1Zu4wuATyUF-rbLF-0LBDB0SXAXyibmxM_19s8GI_4qePXcqE_mWBeswIQg21xEwjixg.Nh89cP4a5-1jw54HCe_2nfWu_b_gWXacahtoPxArVAo&dib_tag=se&keywords=JBL+Flip+6&nsdOptOutParam=true&qid=1747488815&sprefix=jbl+flip+6%2Caps%2C359&sr=8-5"
+      },
+      {
+        "timestamp": "2025-04-10",
+        "price": 9299,
+        "discount": 15,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/jbl-flip-6-12hr-playtime-customize-audio-app-ip67-rating-portable-30-w-bluetooth-speaker/p/itmad738772bc282?pid=ACCGCCFQ3APM6XYZ&lid=LSTACCGCCFQ3APM6XYZKX8GYJ&marketplace=FLIPKART&q=JBL+Flip+6JBL+Flip+6&store=0pm%2F0o7&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=88c4a8e7-8d78-45bc-86fa-2850a63f53fe.ACCGCCFQ3APM6XYZ.SEARCH&ppt=sp&ppn=sp&ssid=qider6fgkw0000001747488909959&qH=c71e13128e8009f1"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Pigeon Oven",
+    "category": "Home Appliances",
+    "rating": 4.6,
+    "image": "https://m.media-amazon.com/images/I/51UPkJdAlnL._SX679_.jpg",
+    "featured": false,
+    "specifications": {
+      "Capacity": "9 Liters",
+      "Power": "1200 Watts",
+      "Material": "Stainless Steel",
+      "Weight": "3.5 kg",
+      "Dimensions": "32 x 22 x 18 cm"
+    },
+    "priceHistory": [
+      {
+        "timestamp": "2025-04-12",
+        "price": 1599,
+        "discount": 15,
+        "store": "Amazon",
+        "url": "https://www.amazon.in/Pigeon-Toaster-Without-Rotisserie-Grilling/dp/B01NCPFE7R/ref=sr_1_12?crid=3KRD3ZWUC9OR6&dib=eyJ2IjoiMSJ9.nZCA5uCrouH5QIZypibAZm2zXlTWGE984PdHeoR2qXmnvgT1Aq8WL2DAFr7hPKQQIANG4SOaGvX-g9sSbV06cPD4QkyiZaVtImize40iCu0zpRTgIz-5EZNISnqbARGant06LtLRdi6MZcmhvYCuSD8C5c2uXSdtToqaR0Q5c7MQ3bIMB_F_qgNCJomHvtK_-IGhvhtkfqX3uT83oCu8oXGq7hy3OTUagf87qafQ-b6uyEVONAnuQzFObOAXo7ba3xbWDxhXkSq_LmDLO6zzVriVolwnP5mUn0qQGNbufhA.UlxnaEMzMbUqS7ZYb29nHRQZy72djJOWIcrs6w9y5vM&dib_tag=se&keywords=home%2Bappliances%2Ball%2Bitems&qid=1748059603&sprefix=home%2Bappl%2Caps%2C889&sr=8-12&th=1"
+      },
+      {
+        "timestamp": "2025-05-01",
+        "price": 66999,
+        "discount": 10,
+        "store": "Flipkart",
+        "url": "https://www.flipkart.com/search?q=Pigeon%20Oven%20Toaster%20Grill%209%20Liters%20&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off"
+      }
+    ]
+  },
+  {
+  "id": 12,
+  "name": "LG Smart Refrigerator",
+  "category": "Home Appliances",
+  "rating": 4.7,
+  "image": "https://m.media-amazon.com/images/I/61+pdg8CfmL.AC_UY327_FMwebp_QL65.jpg",
+  "featured": true,
+  "specifications": {
+    "Capacity": "450L",
+    "Energy Rating": "5 Star",
+    "Cooling System": "Linear Cooling",
+    "Defrosting": "Frost Free",
+    "Compressor": "Inverter Linear Compressor",
+    "Weight": "70 kg"
+  },
+  "priceHistory": [
+    {
+      "timestamp": "2025-04-10",
+      "price": 34990,
+      "discount": 15,
+      "store": "Amazon",
+      "url": "https://www.amazon.in/LG-Inverter-Frost-Free-Refrigerator-GL-I292RPZX/dp/B08X72GY5Q/ref=sr_1_3?crid=9X0ZA5LJBHP&dib=eyJ2IjoiMSJ9.Zg8HMJMu9LCu74gkl-Bff6EiXDsNB9d8np3bqbLqQ4Shct62XtvVt6YvroteOlHSdAZ7Dx_pe0s9Iy_6yj7WuphGhWy5IP5QYsW3nabI_ol_01tIYQejA0hOAZ1MYxuroHXuwBx0_gM1JPc38o6BBm8YYHT_rzDw8c5fS0_g0a6eQv03tcXrYU9CnhTGAydPDtSQBCE9_3Q9MR8dwWwlX4ngwAUDzwFdcuEg30lr9iU.xGf-g_andSeEEyw4vHwVkYI3VCNuxiNv7qHkuYT3r-k&dib_tag=se&keywords=lg+242+l+3+star+smart+inverter+frost-free+double+door+refrigerator&nsdOptOutParam=true&qid=1747489596&sprefix=LG+Smart+Refrigerator%2Caps%2C288&sr=8-3"
+    },
+    {
+      "timestamp": "2025-05-05",
+      "price": 35990,
+      "discount": 10,
+      "store": "Flipkart",
+      "url": "https://www.flipkart.com/lg-242-l-frost-free-double-door-3-star-refrigerator-doorcooling-smart-inverter-compressor/p/itme01a20547384b?pid=RFRGYRZDBHUEFEFW&lid=LSTRFRGYRZDBHUEFEFWXEFAHP&marketplace=FLIPKART&q=lg+242+l+3+star+smart+inverter+frost-free+double+door+refrigerator&store=j9e%2Fabm%2Fhzg&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=fbbdc958-ac44-4260-8c82-467459f3527e.RFRGYRZDBHUEFEFW.SEARCH&ppt=sp&ppn=sp&ssid=dzweyc2yww0000001747489733559&qH=fd606191566ad5b2"
+    }
+  ]
+
+
+}
+]

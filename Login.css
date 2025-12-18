@@ -1,0 +1,112 @@
+/* src/Login.css */
+
+/* Color Palette from Image:
+   #FFFFFF (White)
+   #F7F7F7 (Light Gray)
+   #B0BEC5 (Cool Gray)
+   #455A64 (Dark Slate Gray)
+   #263238 (Very Dark Blue Gray)
+*/
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Use min-height for responsiveness */
+  background-color: #F7F7F7; /* Light Gray - subtle background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern sans-serif font */
+  padding: 1rem;
+  
+  
+/* Ensure padding doesn't affect width */
+
+  /* Add some padding for smaller screens */
+}
+
+.login-form {
+  background: #FFFFFF; /* White - clean form background */
+  padding: 2.5rem 5rem; /* Increased padding for a more spacious feel */
+  border-radius: 12px; /* Slightly more rounded corners */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 6px 10px rgba(0, 0, 0, 0.05); /* Softer, more layered shadow */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Increased gap between elements */
+  width: 100%; /* Responsive width */
+  max-width: 400px; /* Max width for the form */
+  border: 1px solid #E0E0E0; /* Subtle border for definition */
+}
+
+.login-form h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #263238; /* Very Dark Blue Gray - for strong heading */
+  font-size: 1.8rem; /* Slightly larger heading */
+  font-weight: 600; /* Bolder heading */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Space between label (if any) and input */
+}
+
+.input-group label { /* Optional: if you add labels above inputs */
+  font-size: 0.9rem;
+  color: #455A64; /* Dark Slate Gray - for labels */
+  font-weight: 500;
+}
+
+.input-group input {
+  padding: 0.9rem 1rem; /* Comfortable padding */
+  border: 1px solid #B0BEC5; /* Cool Gray - for input borders */
+  border-radius: 6px; /* Consistent rounded corners */
+  font-size: 1rem;
+  color: #263238; /* Dark text for readability */
+  background-color: #FFFFFF; /* Ensure input background is white */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+.input-group input:focus {
+  outline: none; /* Remove default outline */
+  border-color: #455A64; /* Dark Slate Gray - border on focus */
+  box-shadow: 0 0 0 3px rgba(69, 90, 100, 0.15); /* Subtle focus ring */
+}
+
+.login-form button {
+  padding: 1.9rem 1.25rem;
+  border: none;
+  border-radius: 60px;
+  background-color: #455A64; /* Dark Slate Gray - primary button color */
+  color: #FFFFFF; /* White - text on button */
+  font-size: 1rem;
+  font-weight: 600; /* Bolder button text */
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease; /* Smooth transitions */
+  text-transform: uppercase; /* Uppercase button text for style */
+  letter-spacing: 1.5px; /* Slight letter spacing */
+  margin-bottom: 1rem;
+}
+
+.login-form button:hover {
+  background-color: #263238; /* Very Dark Blue Gray - darker on hover */
+  transform: translateY(-1px); /* Slight lift on hover */
+}
+
+.login-form button:active {
+  transform: translateY(0px); /* Press down effect */
+  background-color: #1A2327; /* Even darker on active/click */
+}
+
+/* Optional: Add a subtle link style for things like "Forgot Password?" */
+.form-link {
+  font-size: 0.9rem;
+  color: #455A64; /* Dark Slate Gray */
+  text-decoration: none;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.form-link:hover {
+  color: #263238; /* Very Dark Blue Gray */
+  text-decoration: underline;
+}

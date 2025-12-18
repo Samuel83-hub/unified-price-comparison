@@ -1,0 +1,187 @@
+/* Container for the entire comparison section */
+.food-comparison-container {
+  width: 80%;
+  max-width: 1200px;
+  margin: 40px auto;  /* Center the container */
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* Center content horizontally */
+}
+
+/* Heading */
+.food-comparison-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search Section */
+.food-search {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 600px;  /* Limit the width of the search area */
+}
+
+.food-search input {
+  padding: 12px 15px;
+  width: 100%;  /* Take full width within the container */
+  max-width: 400px;  /* Max width for better control */
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  font-size: 16px;
+  transition: border 0.3s ease;
+  box-sizing: border-box;
+}
+
+.food-search input:focus {
+  border-color: #ff5722;
+  outline: none;
+}
+
+.food-search button {
+  padding: 12px 25px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.food-search button:hover {
+  background-color: #e64a19;
+  transform: scale(1.05);
+}
+
+/* Flexbox container for food cards */
+.food-cards-container {
+  display: flex;
+  justify-content: center;  /* Center cards horizontally */
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.food-card {
+  width: 100%;
+  max-width: 350px;  /* Limit the card width */
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.food-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.food-card:hover .food-image {
+  transform: scale(1.05);
+}
+
+/* Price Section */
+.price-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.price-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;  /* Center the text */
+}
+
+.platform-logo {
+  width: 25px;
+  height: auto;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+
+.platform-link {
+  text-decoration: none;
+  color: #ff5722;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.platform-link:hover {
+  color: #e64a19;
+}
+
+/* No food found message */
+.no-food {
+  font-size: 1.2rem;
+  color: #888;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .food-comparison-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .food-search input {
+    width: 70%;
+  }
+
+  .food-search button {
+    width: 100px;
+    padding: 12px;
+  }
+
+  /* Ensure cards are centered and responsive on medium screens */
+  .food-cards-container {
+    justify-content: center;
+  }
+
+  .food-card {
+    max-width: 90%; /* Decrease card width on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .food-search input {
+    width: 80%;
+  }
+
+  .food-search button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  /* Stack cards vertically on very small screens */
+  .food-cards-container {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}

@@ -1,0 +1,288 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Overall layout */
+.ride-comparison-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* Side images */
+.side-image {
+  width: 320px; /* Increased width */
+  padding: 30px 15px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.side-image img {
+  width: 100%;
+  max-height: 200vh;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  max-width: 800px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+  font-weight: 600;
+  color: #2c3e50;
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin: 10px 0 30px;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 0 0 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #34495e;
+}
+
+/* Subcategory Header */
+.subcategory-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.subcategory-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.subcategory-title {
+  font-size: 24px;
+  margin: 0;
+}
+
+/* Form */
+.ride-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.ride-form input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.compare-btn {
+  background-color: #0056b3;
+  color: white;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.compare-btn:hover {
+  background-color: #003d80;
+}
+
+/* Rides List */
+.rides-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Ride Card */
+.ride-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: white;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  cursor: default;
+}
+
+.ride-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+  cursor: pointer;
+}
+
+/* Highlight lowest price card */
+.highlight-lowest-price {
+  background-color: #fff7cc;
+  border: 2px solid #ffd700;
+}
+
+/* Lowest price label badge */
+.lowest-price-label {
+  background-color: #ffd700;
+  color: #000;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(255, 215, 0, 0.5);
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  user-select: none;
+  z-index: 2;
+}
+
+/* Ride info layout */
+.ride-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.ride-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Ride name with icon */
+.ride-name {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #34495e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Price */
+.ride-price {
+  color: #27ae60; /* green */
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* Estimated time */
+.ride-time {
+  color: #2980b9; /* blue */
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Surge alert badge */
+.surge-alert {
+  background-color: #e74c3c; /* red */
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 10px;
+  display: inline-block;
+}
+
+/* Features tags */
+.features {
+  margin-top: 10px;
+}
+
+.feature-tag {
+  background-color: #e0e0e0;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin: 0 5px 5px 0;
+  display: inline-block;
+}
+
+/* Book Button */
+.book-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+.book-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ride-comparison-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .side-image {
+    display: none; /* Hide side images on mobile */
+  }
+
+  .main-content {
+    padding: 20px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .ride-form input {
+    font-size: 14px;
+  }
+
+  .compare-btn {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .subcategory-title {
+    font-size: 20px;
+  }
+
+  .ride-card {
+    padding: 15px;
+  }
+
+  .book-btn {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,448 @@
+/* Root Container */
+.product-comparison {
+  padding: 40px;
+  max-width: 1200px;
+  margin: 20px auto; /* Added top/bottom margin for spacing on the page */
+  background-color: #FFFFFF; /* White background for the main component card */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(38, 50, 56, 0.08); /* Themed shadow */
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-size: 34px;
+  color: #263238; /* Very Dark Blue Gray */
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 18px;
+  color: #455A64; /* Dark Slate Gray */
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+/* Search and Filter Section */
+.search-filter {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.search-filter input,
+.search-filter select {
+  padding: 12px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #B0BEC5; /* Cool Gray */
+  width: 250px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #FFFFFF; /* Ensure input background is white */
+  color: #263238; /* Text color inside input */
+}
+
+.search-filter input:focus,
+.search-filter select:focus {
+  outline: none;
+  border-color: #455A64; /* Dark Slate Gray */
+  box-shadow: 0 0 0 3px rgba(69, 90, 100, 0.15); /* Subtle focus ring */
+}
+
+/* Product Grid */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+/* Product Card */
+.product-card {
+  position: relative;
+  background-color: #FFFFFF; /* White */
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(38, 50, 56, 0.07); /* Themed shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-8px); /* Slightly less lift for subtlety */
+  box-shadow: 0 12px 25px rgba(38, 50, 56, 0.1); /* Enhanced themed shadow */
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 12px;
+  background-color: #F7F7F7; /* Light Gray for image background */
+}
+
+/* Product Info in Card */
+.product-details h3 {
+  font-size: 20px;
+  color: #263238; /* Very Dark Blue Gray */
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.product-details .category {
+  font-size: 14px;
+  color: #B0BEC5; /* Cool Gray */
+}
+
+.rating { /* Assuming this is text, if using icons, style the icon color */
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  margin-top: 8px;
+}
+
+/* Product Details and Price Comparison Section */
+.product-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left Section - Product Details */
+.product-left {
+  flex: 1;
+  padding: 30px;
+  background-color: #FFFFFF; /* White */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(38, 50, 56, 0.07); /* Themed shadow */
+  max-width: 550px;
+  position: relative;
+}
+
+.product-left img {
+  width: 100%;
+  max-width: 400px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  border-radius: 8px; /* Added radius to main product image */
+}
+
+.product-left h2 {
+  font-size: 28px;
+  color: #263238; /* Very Dark Blue Gray */
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.product-left .offer { /* e.g., "Special Offer" text */
+  font-size: 20px;
+  color: #455A64; /* Dark Slate Gray */
+  font-weight: 500;
+}
+
+.product-left .rating, /* Re-confirming color */
+.product-left .reviews {
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  margin-bottom: 10px;
+}
+
+.product-left .description {
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  line-height: 1.6;
+  margin-top: 20px;
+  font-weight: 400;
+}
+
+/* Price Section */
+.product-left .price {
+  font-size: 28px;
+  color: #263238; /* Very Dark Blue Gray */
+  font-weight: 700;
+  margin-top: 25px;
+}
+
+.product-left .price .discount { /* Strikethrough price */
+  color: #B0BEC5; /* Cool Gray */
+  font-size: 22px;
+  text-decoration: line-through;
+  margin-left: 15px;
+  font-weight: 400; /* Lighter weight for strikethrough */
+}
+
+/* Available Offers Section */
+.product-left .offers {
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  margin-top: 25px;
+}
+
+.product-left .offers p {
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+/* Button to Add to Cart */
+.product-left .add-to-cart {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 35px;
+  font-size: 18px;
+  background-color: #263238; /* Very Dark Blue Gray - Primary Button */
+  color: #FFFFFF; /* White */
+  border: none; /* Remove border if any */
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  font-weight: 600;
+}
+
+.product-left .add-to-cart:hover {
+  background-color: #455A64; /* Dark Slate Gray - Hover */
+}
+
+/* Right Section - Price Comparison */
+.product-right {
+  flex: 1;
+  padding: 30px;
+  background-color: #FFFFFF; /* White */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(38, 50, 56, 0.07); /* Themed shadow */
+  max-width: 550px;
+}
+
+/* Price Comparison Section */
+.comparison-section {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Platform Boxes */
+.platform-box {
+  background-color: #F7F7F7; /* Light Gray */
+  padding: 20px;
+  border-radius: 12px;
+  text-align: left;
+  border: 1px solid #E0E0E0; /* Lighter border, subtle */
+  box-shadow: none; /* Removed inset shadow, keeping it flat */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.platform-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(38, 50, 56, 0.08); /* Themed shadow on hover */
+  border-color: #B0BEC5; /* Slightly darker border on hover */
+}
+
+.platform-box h4 { /* Platform Name */
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #263238; /* Very Dark Blue Gray */
+  font-weight: 600;
+}
+
+.platform-box p { /* Additional info like "Free Shipping" */
+  font-size: 14px;
+  color: #455A64; /* Dark Slate Gray */
+  margin: 4px 0;
+}
+
+.platform-box h3 { /* Price on Platform */
+  font-size: 20px;
+  color: #263238; /* Very Dark Blue Gray */
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.discount { /* e.g., "10% off" text, separate from price strikethrough */
+  color: #455A64; /* Dark Slate Gray */
+  font-weight: 500;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* View Button */
+.view-button {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #FFFFFF; /* White */
+  background-color: #455A64; /* Dark Slate Gray - Secondary Button */
+  padding: 8px 15px;
+  text-decoration: none;
+  border: none; /* Remove border if any */
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  font-weight: 600;
+  width: 100%;
+  text-align: center;
+}
+
+.view-button:hover {
+  background-color: #263238; /* Very Dark Blue Gray - Hover */
+  transform: translateY(-2px);
+}
+
+.view-button:active {
+  background-color: #1A2327; /* Darker shade for active */
+  transform: translateY(1px);
+}
+
+/* Featured Tag */
+.featured {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: #263238; /* Very Dark Blue Gray */
+  color: #FFFFFF; /* White */
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(38, 50, 56, 0.3); /* Themed shadow for tag */
+}
+
+/* No Products Found Message */
+.no-products {
+  text-align: center;
+  font-size: 20px;
+  color: #455A64; /* Dark Slate Gray */
+  margin-top: 50px;
+  font-weight: 500; /* Adjusted weight */
+}
+
+/* Tabs for Specifications, Product Details, Price History */
+.product-tabs {
+  display: flex;
+  /* justify-content: space-between; -- Let gap handle spacing or use flex-start */
+  justify-content: flex-start;
+  gap: 10px; /* Gap between tab buttons */
+  margin-bottom: 30px;
+  border-bottom: 2px solid #B0BEC5; /* Cool Gray */
+}
+
+.product-tabs button {
+  background: none;
+  border: none; /* Remove individual borders */
+  border-bottom: 3px solid transparent; /* For active indicator */
+  padding: 12px 20px; /* Adjusted padding */
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  border-radius: 0; /* Tabs usually don't have individual radius this way */
+  cursor: pointer;
+  transition: color 0.3s ease, border-color 0.3s ease;
+  font-weight: 500;
+  margin-bottom: -2px; /* To align with container's border-bottom */
+}
+
+.product-tabs button.active {
+  color: #263238; /* Very Dark Blue Gray */
+  border-bottom-color: #263238; /* Active indicator line */
+  font-weight: 600;
+}
+
+.product-tabs button:hover {
+  color: #263238; /* Very Dark Blue Gray */
+}
+
+/* Product Info Row (Container for Tabs content) */
+.product-info-row {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Each Tab Content (Specification, Product Details, Price History) */
+.product-info-column {
+  flex: 1;
+  min-width: 300px;
+  padding: 30px;
+  background-color: #FFFFFF; /* White */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(38, 50, 56, 0.07); /* Themed shadow */
+  border: 1px solid #F7F7F7; /* Very subtle border */
+}
+
+.product-info-column h3 {
+  font-size: 24px;
+  color: #263238; /* Very Dark Blue Gray */
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.product-info-column ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.product-info-column ul li {
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray for list items */
+  margin-bottom: 10px; /* Increased spacing */
+  line-height: 1.6;
+}
+
+.product-info-column p {
+  font-size: 16px;
+  color: #455A64; /* Dark Slate Gray */
+  line-height: 1.6;
+}
+
+/* Back Button */
+.back-button {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #455A64; /* Dark Slate Gray - Secondary button */
+  color: #FFFFFF; /* White */
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  background-color: #263238; /* Very Dark Blue Gray - Hover */
+}
+/* Highlighted Product Name */
+.highlight-name {
+  color: #1A237E; /* Indigo Darker */
+  font-weight: 700;
+  font-size: 22px;
+}
+
+/* Highlighted Price */
+.highlight-price {
+  color: #2E7D32; /* Dark Green */
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Highlighted Discount */
+.highlight-discount {
+  color: #D32F2F; /* Strong Red for discounts */
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Highlighted Website Name */
+.highlight-website {
+  color: #0288D1; /* Blue for website/links */
+  font-weight: 600;
+  font-size: 16px;
+}

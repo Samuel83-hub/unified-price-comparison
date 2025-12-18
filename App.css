@@ -1,0 +1,257 @@
+/* app.css */
+
+/* Global reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensure html and body take full height */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font stack */
+  background-color: #F7F7F7; /* Light Gray - Base background */
+  color: #455A64;           /* Dark Slate Gray - Default text color */
+}
+
+/* Root container to manage layout */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Styles for the main div rendered by your App component */
+.light-mode, .dark-mode { /* Assuming these classes might still be used for structure or future JS hooks */
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Header */
+.header {
+  background-color: #263238; /* Very Dark Blue Gray - Header background */
+  color: #FFFFFF;           /* White - Header text */
+  padding: 15px 20px; /* Added a bit more horizontal padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Main content area (wrapper for categories and actual page content) */
+.main-container {
+  display: flex;
+  flex-grow: 1;
+  transition: background-color 0.3s ease; /* Transition for potential bg changes */
+}
+
+/* Sidebar for categories */
+.categories-container {
+  width: 250px;
+  background-color: #FFFFFF; /* White - Sidebar background */
+  padding: 20px;
+  border-right: 1px solid #B0BEC5; /* Cool Gray - Border */
+  color: #455A64;                 /* Dark Slate Gray - Sidebar text */
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  flex-shrink: 0; /* Prevent sidebar from shrinking */
+}
+
+.categories-container:hover {
+  background-color: #F7F7F7; /* Light Gray - Subtle hover for sidebar */
+}
+
+/* Content area where main components load */
+.content-container {
+  flex-grow: 1;
+  padding: 25px; /* Increased padding */
+  background-color: #FFFFFF; /* White - Main content background */
+  transition: background-color 0.3s ease;
+  color: #455A64; /* Dark Slate Gray - Content text */
+}
+
+/* Footer */
+.footer {
+  background-color: #263238; /* Very Dark Blue Gray - Footer background */
+  color: #B0BEC5;           /* Cool Gray - Footer text */
+  text-align: center;
+  padding: 15px 0; /* Adjusted padding */
+  width: 100%;
+  margin-top: auto;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  flex-shrink: 0; /* Prevent footer from shrinking */
+}
+
+.footer a {
+  color: #FFFFFF; /* White - Footer links, stand out on dark background */
+  text-decoration: none;
+  margin: 0 10px; /* Adjusted margin */
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #F7F7F7; /* Light Gray - Slight hover effect for links */
+}
+
+/* Search bar container */
+.search-container {
+  display: flex;
+  justify-content: center; /* Keep centered if in header or a wide area */
+  margin: 0 15px; /* Allow it to be part of header flow */
+  /* margin-top: 20px; -- Removed, assuming it's part of header or specific section */
+}
+
+.search-bar {
+  width: 350px; /* Adjusted width */
+  padding: 10px 15px;
+  border: 1px solid #B0BEC5; /* Cool Gray - Border */
+  border-radius: 25px 0 0 25px;
+  outline: none;
+  color: #263238;           /* Very Dark Blue Gray - Text input color */
+  background-color: #FFFFFF; /* White - Background */
+  font-size: 0.9rem;
+}
+
+.search-bar:focus {
+  border-color: #455A64; /* Dark Slate Gray - Focus border */
+  box-shadow: 0 0 0 2px rgba(69, 90, 100, 0.1); /* Subtle focus ring */
+}
+
+.search-btn {
+  padding: 10px 20px;
+  background-color: #455A64; /* Dark Slate Gray - Button background */
+  border: 1px solid #455A64;   /* Matching border */
+  border-left: none; /* Ensure seamless connection with search bar */
+  border-radius: 0 25px 25px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: #FFFFFF;           /* White - Button text */
+  font-size: 0.9rem;
+}
+
+.search-btn:hover {
+  background-color: #263238; /* Very Dark Blue Gray - Hover background */
+}
+
+/* Navigation Links (e.g., in Header or Categories sidebar) */
+.nav-links a {
+  color: #B0BEC5; /* Cool Gray - Default link color in dark Header */
+  /* If in light sidebar, this would be #455A64 */
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 8px 12px; /* Add some padding for better click targets */
+  border-radius: 4px; /* Rounded corners for links */
+  font-size: 0.95rem; /* Adjusted font size */
+  transition: color 0.3s ease, background-color 0.3s ease;
+  font-weight: 500;
+}
+
+/* Assuming .nav-links are in the .header (dark background) */
+.nav-links a:hover {
+  color: #FFFFFF;
+  background-color: #455A64; /* Dark Slate Gray - Hover background */
+}
+
+.nav-links a.active {
+  background-color: #455A64; /* Dark Slate Gray - Active background */
+  color: #FFFFFF;
+  font-weight: 600; /* Slightly bolder for active state */
+}
+
+/* Themed Circles (repurposed from .circle-red, .circle-orange) */
+.circle-themed-primary {
+  background-color: #263238; /* Very Dark Blue Gray */
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;           /* White */
+  font-size: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.circle-themed-secondary {
+  background-color: #455A64; /* Dark Slate Gray */
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;           /* White */
+  font-size: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* White Overlay - This seems fine as is, using white from the theme */
+.white-overlay {
+  background-color: #ffffff;
+  opacity: 0.7;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -1; /* Be mindful of stacking context if issues arise */
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+
+  .categories-container {
+    width: 100%;
+    padding: 15px; /* Adjusted padding */
+    border-right: none;
+    border-bottom: 1px solid #B0BEC5; /* Cool Gray - Border */
+  }
+
+  .content-container {
+    padding: 15px; /* Adjusted padding */
+  }
+
+  .search-bar {
+    width: calc(100% - 100px); /* Adjust based on button width, may need flex-grow */
+    /* flex-grow: 1; -- Alternative to fixed width */
+  }
+
+  /* .search-btn width remains auto based on padding */
+
+  .search-container { /* Adjust search container for mobile */
+    width: 100%;
+    margin: 10px 0; /* Add vertical margin if it stacks in header */
+    padding: 0 15px; /* Ensure it has padding if header padding is removed */
+    box-sizing: border-box;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch; /* Make items like nav fill width */
+    padding: 10px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column; /* Stack nav links */
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-links a {
+    margin: 5px 0; /* Adjust margin for stacked links */
+    text-align: center; /* Center text for stacked links */
+  }
+
+  .footer {
+    font-size: 0.9rem;
+    padding: 10px 0;
+  }
+
+  .circle-themed-primary,
+  .circle-themed-secondary {
+    width: 80px;
+    height: 80px;
+    font-size: 1.2rem;
+  }
+}

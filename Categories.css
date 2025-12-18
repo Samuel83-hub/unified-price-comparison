@@ -1,0 +1,125 @@
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  transition: width 0.3s ease-in-out;
+  background-color: #F4F6F8;
+  border-right: 1px solid #ddd;
+  padding: 75px 5px;
+  border-radius: 10px 0 0 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+
+/* Collapsed sidebar state */
+.sidebar.collapsed {
+  width: 60px;
+  padding: 25px 5px;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2C3E50;
+  text-align: center;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Main category buttons */
+.main-categories button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  color: #333;
+}
+
+/* Hover effect for main categories */
+.main-categories button:hover {
+  background-color: #F1F1F1;
+  transform: translateX(5px);
+}
+
+/* Category icon */
+.category-icon {
+  font-size: 20px;
+  color: #6C757D;
+}
+
+/* Category logo */
+.category-logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #FFF;
+}
+
+/* Active category style */
+.active-category {
+  background-color: #3498DB;
+  color: #FFFFFF;
+  border: 1px solid #217dbb;
+}
+
+/* Subcategories container */
+.sub-categories {
+  margin-top: 10px;
+  padding-left: 20px;
+  padding-right: 10px;
+  max-height: 400px;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+/* Collapsed subcategories */
+.sub-categories.collapsed {
+  max-height: 0;
+  overflow: hidden;
+}
+
+/* Subcategory button */
+.sub-category-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background-color: #F8F9FA;
+  border: 1px solid #DDD;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #333;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Subcategory icon */
+.subcategory-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  object-fit: contain;
+  background-color: #FFF;
+  border: 1px solid #CCC;
+}
+
+/* Hover effect for subcategories */
+.sub-category-btn:hover {
+  background-color: #E2E6EA;
+  transform: translateX(5px);
+}
+
+/* Adjustments for collapsed sidebar buttons */
+.sidebar.collapsed .main-categories button {
+  padding-left: 10px;
+}

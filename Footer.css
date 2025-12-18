@@ -1,0 +1,41 @@
+/* Footer Container */
+.footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+  width: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Links in Footer */
+.footer a {
+  color: #feda6a; /* Light yellow for links */
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Body and HTML Full Height */
+html, body {
+  height: 100%; /* Full height for the viewport */
+  margin: 0; /* Remove default margin */
+}
+
+/* Flexbox Container for the Page */
+.app-container {
+  display: flex;
+  flex-direction: column; /* Makes the layout columnar */
+  min-height: 100vh; /* Ensures the container takes at least the full viewport height */
+}
+
+/* Content section, allows the page to grow */
+.content {
+  flex-grow: 1; /* This pushes the footer to the bottom */
+}
+
+/* Ensure the footer is sticky at the bottom of the page */
